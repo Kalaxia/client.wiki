@@ -9,3 +9,4 @@ Architecture
 ------
 
 * [Network](Network)
+* [Store](Store)
