@@ -4,7 +4,7 @@
 For text to be translated in script use the method `tr(String)` this will use the current local to generate the text.
 To change the local use `TranslationServer.set_locale("fr")` to change the local to french
 
-Some keys might not be found directly inside the code. You can add them inside a text file in locales (any `*.txt`) by adding _("key").
+Some keys might not be found directly inside the code. You can add them inside a text file in locales (any `*.txt`) by adding `_("key")`.
 This will instruct the pybabel to add the key to the translation file.
 
 ## Generate a translation file
