@@ -1,3 +1,7 @@
+## note for translators
+
+Please do not translate any entries that has not at least one dot by instance translate `action.ui_add_fleet` but do not translate `action`, the latter one is probably a text that was not implemented properly in the code.
+Also there is no need to translate keys `no_translate.*` as it is used only in the editor as placeholder text.
 
 ## translated text
 
