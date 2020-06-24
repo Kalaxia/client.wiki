@@ -26,9 +26,13 @@ This will generate the main file that locales will use
 ## Generate a translation file `.po`
 
 if a local file already exists use
-`
-msgmerge --update --backup=none fr.po messages.pot
-`
+```
+msgmerge --update --backup=none fr.po translations.pot
+```
 inside "locales" folder.
 If the file does not already exist use
-use `msginit --no-translator --input=translations.pot --locale=fr` inside "locales" folder
+use 
+```
+msginit --no-translator --input=translations.pot --locale=fr
+``` 
+inside "locales" folder
