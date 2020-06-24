@@ -18,7 +18,7 @@ The generation use pybabel. To install this tool use `pip install babel babel-go
 In order to generate a `.pot` file simply use the command 
 
 ```
-pybabel extract -F babelrc -k text -k LineEdit/placeholder_text -k tr -o locales/translations.pot .
+pybabel extract -F babelrc -k text -k LineEdit/placeholder_text -k tr -o locales/translation.pot .
 ```
 
 This will generate the main file that locales will use
@@ -27,12 +27,12 @@ This will generate the main file that locales will use
 
 if a local file already exists use
 ```
-msgmerge --update --backup=none fr.po translations.pot
+msgmerge --update --backup=none fr.po translation.pot
 ```
 inside "locales" folder.
 If the file does not already exist use
 use 
 ```
-msginit --no-translator --input=translations.pot --locale=fr
+msginit --no-translator --input=translation.pot --locale=fr
 ``` 
 inside "locales" folder
