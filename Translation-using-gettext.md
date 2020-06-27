@@ -4,15 +4,18 @@ Please do not translate any entries that has not at least one dot by instance tr
 Also there is no need to translate keys `no_translate.*` as it is used only in the editor as placeholder text.
 Moreover incomplete keys like `action.` `action.key.mouse_key_` can be ignored too
 
-## translated text
+## translated text inside godot
 
 For text to be translated in script use the method `tr(String)` this will use the current local to generate the text.
-To change the local use `TranslationServer.set_locale("fr")` to change the local to french
+To change the local use `TranslationServer.set_locale("fr")` to change the local to french.
+Moreover some text in scenes are automatically translated
 
 Some keys might not be found directly inside the code. You can add them inside a text file in locales (any `*.txt`) by adding `_("key")`.
 This will instruct the pybabel to add the key to the translation file.
 
 ## Generate a translation file
+
+### First step generate a `.pot`
 
 The generation use pybabel. To install this tool use `pip install babel babel-godot`
 In order to generate a `.pot` file simply use the command 
@@ -23,7 +26,13 @@ pybabel extract -F babelrc -k text -k LineEdit/placeholder_text -k tr -o locales
 
 This will generate the main file that locales will use
 
-## Generate a translation file `.po`
+#### note for windows user
+
+if you are using windows you may have a problems with `.tscn` as babel-godot has issues extracting files with windows end of line characters.
+It is advice to use the UNIX file encoding. By default godot editor use this encoding, please keep it that way. 
+Moreover, git might automatically convert en of line char to windows encoding. To deactivate this feature use `git config core.autocrlf false`.
+
+### Second step : generate the locale file `.po`
 
 if a local file already exists use
 ```
