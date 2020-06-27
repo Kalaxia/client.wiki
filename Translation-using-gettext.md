@@ -28,7 +28,7 @@ This will generate the main file that locales will use
 
 #### note for windows user
 
-if you are using windows you may have a problems with `.tscn` as babel-godot has issues extracting files with windows end of line characters.
+If you are using windows you may have a problems with `.tscn` as babel-godot has issues extracting files with windows end of line characters.
 It is advice to use the UNIX file encoding. By default godot editor use this encoding, please keep it that way. 
 Moreover, git might automatically convert en of line char to windows encoding. To deactivate this feature use `git config core.autocrlf false`.
 
