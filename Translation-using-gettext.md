@@ -2,7 +2,8 @@
 
 Please do not translate any entries that has not at least one dot by instance translate `action.ui_add_fleet` but do not translate `action`, the latter one is probably a text that was not implemented properly in the code.
 Also there is no need to translate keys `no_translate.*` as it is used only in the editor as placeholder text.
-Moreover incomplete keys like `action.` or `action.key.mouse_key_` can be ignored too
+Moreover incomplete keys like `action.` or `action.key.mouse_key_` can be ignored too.
+However do translate keys like `hud.details.fleet.number_of_ship_total %d` where the %d indicate that you should include a %d in the translation.
 
 ## translated text inside godot
 
