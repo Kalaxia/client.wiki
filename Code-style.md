@@ -21,7 +21,7 @@ Root
 
 #### Code 1:
 ```python
-Extends Node
+extends Node
 
 export(int) number = 0 setget set_number
 
@@ -44,7 +44,7 @@ this should be the most common code used. It has the advantages that it is easy 
 
 #### Code 2:
 ```python
-Extends Node
+extends Node
 
 export(int) number = 0 setget set_number
 
@@ -67,7 +67,7 @@ This is similar of code 1. However we acces the grand children trough children. 
 
 #### Code 3:
 ```python
-Extends Node
+extends Node
 
 export(int) number = 0 setget set_number
 
