@@ -83,7 +83,7 @@ func set_number(new_number):
 func _update_nodes():
     $Children/GrandChildren.number = number
 ```
-This code is rarer but can be useful, as we prefer code 1. This code can be however useful if the code inside the node is sufficiently small or the structure won't change. The advantage is that inside a packaged scene we can access the descendant node just after the initialization. Therefore a check whether the literal is null is not necessary (if you are sure that the node is inside the packaged scene or is initialized in `_init()`), we do not need to update the node on ready. However the disadvantage is that it become harder to change the structure of the scene as every call to the literal has to be changed. It is advise to use it sparely and prefer the style of 1 for larger node.
+This code style is rarer as we prefer code 1. This code can be however useful if the code inside the node is sufficiently small or the structure won't change. The advantage is that inside a packaged scene we can access the descendant node just after the initialization. Therefore a check whether the literal is null is not necessary (if you are sure that the node is inside the packaged scene or is initialized in `_init()`), we do not need to update the node on ready. However the disadvantage is that it become harder to change the structure of the scene as every call to the literal has to be changed. It is advise to use it sparely and prefer the style of 1 for larger node.
 
 
 ## Communication between node
