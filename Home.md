@@ -10,6 +10,7 @@ Architecture
 
 * [Network](Network)
 * [Store](Store)
+* [Code-style](Code-style)
 
 Good practice
 --------------
