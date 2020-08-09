@@ -19,7 +19,7 @@ Root
     
 ```
 
-Code 1:
+#### Code 1:
 ```python
 Extends Node
 
@@ -42,7 +42,7 @@ func _update_nodes():
 ```
 this should be the most common code used. It has the advantages that it is easy to change the structure of the scene with minimal change in the code and that it still works. The inconvenience is that `grand_children` is only available after the node is ready meaning that we need to check that it is not null and in `_ready()` we need to call `_update_nodes()`.
 
-Code 2:
+#### Code 2:
 ```python
 Extends Node
 
@@ -65,7 +65,7 @@ func _update_nodes():
 ```
 This is similar of code 1. However we acces the grand children trough children. This can be more useful over code 1 if you have a large structure under children and you know that the structure under children won't be change but that above children the structure might change in that case only the path to get to children has to be changed. That case is however rare. The other case is if GrandChildren is not in the packaged scene but added by the code and its name change.
 
-Code 3:
+#### Code 3:
 ```python
 Extends Node
 
