@@ -38,7 +38,7 @@ func set_number(new_number):
 
 func _update_nodes():
     if grand_children != null:
-        grand_children.numer = number
+        grand_children.number= number
 ```
 this should be the most common code used. It has the advantages that it is easy to change the structure of the scene with minimal change in the code and that it still works. The inconvenience is that `grand_children` is only available after the node is ready meaning that we need to check that it is not null and in `_ready()` we need to call `_update_nodes()`.
 
@@ -61,9 +61,11 @@ func set_number(new_number):
 
 func _update_nodes():
     if children != null:
-        children.get_node("GrandChildren").numer = number
+        children.get_node("GrandChildren").number= number
 ```
+This is similar of code 1. However we acces the grand children trough children. This can be more useful over code 1 if you have a large structure under children and you know that the structure under children won't be change but that above children the structure might change in that case only the path to get to children has to be changed. That case is however rare. The other case is if GrandChildren is not in the packaged scene but added by the code and its name change.
 
+Code 3:
 ```python
 Extends Node
 
@@ -81,6 +83,8 @@ func set_number(new_number):
 func _update_nodes():
     $Children/GrandChildren.numer = number
 ```
+This code is rarer but can be useful, as we prefer code 1. This code can be however useful if the code inside the node is sufficiently small or the structure won't change. The advantage is that inside a packaged scene we can access the descendant node just after the initialization. Therefore a check whether the literal is null is not necessary, we do not need to update the node on ready. However the disadvantage is that it become harder to change the structure of the scene as every call to the literal has to be changed. It is advise to use it sparely and prefer the style of 1 for larger node.
+
 
 ## Communication between node
 
