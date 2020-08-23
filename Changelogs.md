@@ -92,3 +92,53 @@
 ## Evolutions
 
 - HUD redesign, selected system scaling, alerts
+
+# 0.1.1 (Map improvement)
+## Features
+
+- add shortcut to center on selected system (C by default)
+- range of fleet on map
+
+
+## Evolution
+
+- System loading with pagination
+- the HUD scale with the screen size
+- Lobby redesign
+- Camera limits on map
+
+
+## Fix
+
+- HTTP(S) client
+- monitor display option not working
+
+# 0.1.0
+
+## Features
+
+- Go back to main menu after game is finished
+- Camera movement on map
+- Menu option for key binding
+- option saved in config file
+- credits screen
+- particles on map with paralax
+- Stacking audio manager
+- Volume option
+- tranlations
+- Graphical options
+
+## Evolution
+
+- custom HTTP(S) networking
+- more intuitive username input
+- moving fleet, fleet pin and systems have now a color different between you and your allies
+- picto of system and fleet change (one per faction + 1 neutral)
+- crown on fleet and system controlled
+- moving fleet scale changed
+- theming
+
+## Fix
+
+- pin superposing
+- 
