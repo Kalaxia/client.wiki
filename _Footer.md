@@ -1,1 +1,1 @@
-[Discord Server](https://discord.com/invite/mDTms5c) | [Itch.io](https://kalaxia-contributors.itch.io/kalaxia) | [kalaxia.com](https://www.kalaxia.com) | [kalaxia.org](https://www.kalaxia.org)
+[Game API](https://github.com/Kalaxia/v2-api) | [Discord Server](https://discord.com/invite/mDTms5c) | [Itch.io](https://kalaxia-contributors.itch.io/kalaxia) | [kalaxia.com](https://www.kalaxia.com) | [kalaxia.org](https://www.kalaxia.org)
