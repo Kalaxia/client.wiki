@@ -35,14 +35,13 @@
 
 ## Features
 
--Building construction
--Mining gains
--Blinking shipyard icon if ships are available
--View allied systems buildings
+- Building construction
+- Mining gains
+- Blinking shipyard icon if ships are available
+- View allied systems buildings
 
 ## Evolutions
-
--Interface colors depending on the played faction
+- Interface colors depending on the played faction
 ## Fixes
 
 - Memory overflow when computing the construction time of heavy ship commands, which could cause very fast times for big quantities
@@ -58,6 +57,7 @@
 - Ship production queue
 - Ship assignment
 - New ships (corvette, frigate, cruiser)
+- Loading screen
 
 ## Evolutions
 
@@ -136,7 +136,6 @@
 
 ## Features
 
-- Go back to main menu after game is finished
 - Camera movement on map
 - Menu option for key binding
 - option saved in config file
@@ -156,17 +155,87 @@
 - crown on fleet and system controlled
 - moving fleet scale changed
 - theming
+- The back has now a Data Base
 
 ## Fix
 
 - pin superposing
+- data remaining in memory after the game finished
+
 
 # 0.0.5
 
+**Long name** : 0.0.5-0-gf6021d9
+
+## Features
+
+- README
+- go back to main menu
+- highlight of system in rage
+- shortcut for fleet creation and adding ships
+
+## Evolution
+
+- Update the lobby creator when the previous one leaves
+- Highlight selected fleet
+- Loading bar before game starts
+
+## Fix
+
+- visualisation of travelling fleets in a conquerred system
+- fleet that move appear diffrently 
+
+
 # 0.0.4
 
-# 0.0.3
+**Long name** : 0.0.4-0-gef1faa0
 
-# 0.0.2
+## Evolution
 
-# 0.0.1
+- Factions are return by the API instead of being hard coded inside the client
+
+
+# 0.0.3 (Combat ans ships)
+
+**Long name** : 0.0.3-0-ge7d5f3a
+
+## Features
+
+- adding ships to fleet
+- animation fleet sailing
+- fleet pin
+- basic combat
+
+
+# 0.0.2 (Basic game)
+
+**Long name** : 0.0.2-0-g0f7df8b
+
+## Features
+
+- Basic map
+- Wallet and income
+- system selection
+- HUD system details
+
+## Evolution
+
+- update lobby name
+
+## Fix
+
+- There has to be at least 2 different faction to launch the game
+- player count
+- Size of banner in lobby
+
+# 0.0.1 (Lobby)
+
+**Long name** : 0.0.1-0-ge2295d7
+
+## Features
+
+- Authentication
+- Web socket communication
+- Lobby
+- Player counter
+- Launch game
