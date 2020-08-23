@@ -83,11 +83,12 @@
 ## Features
 
 - Check if an username is already in use
-- New galaxy map generation
 
 ## Evolution
 
 - added blue tint to strategic systems
+- Galaxy map generation
+
 
 ## Fix
 
@@ -107,13 +108,18 @@
 - Strategic systems generations
 - Gain of victory points
 - Board of the factions victory points
-- Fixes
-- "Back to the main menu" button no longer crashes the server
-- Fleets are properly updated after a defensive victory
+
 
 ## Evolutions
 
 - HUD redesign, selected system scaling, alerts
+- Galaxy map generation
+
+## Fix
+
+- Fleets are properly updated after a defensive victory
+- "Back to the main menu" button no longer crashes the server
+
 
 # 0.1.1 (Map improvement)
 
@@ -121,8 +127,9 @@
 
 ## Features
 
-- add shortcut to center on selected system (C by default)
-- range of fleet on map
+- Add shortcut to center on selected system (C by default)
+- Range of fleet on map
+- New galaxy map generation
 
 
 ## Evolution
