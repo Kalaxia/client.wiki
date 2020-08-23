@@ -8,6 +8,11 @@
 * [Store](Store)
 * [Code style](Code-style)
 
+## Game element
+
+* [Menu](In-game-menu)
+* [Custom buttons](Custom-buttons)
+
 ## Good practice
 
 * [Case sensitivity of file names](Good-practice-case-sensitivity-of-file-names)
