@@ -1,12 +1,12 @@
 # 0.1.7 (TBA)
 
-# 0.1.6-1
+# 0.1.6-1 (Hot fix)
 
 ## Fix
 
 - Menu of composition closing all the time
 
-# 0.1.6
+# 0.1.6 (Game speed and size configuration)
 ## Features
 
 - Game size and speed configuration
@@ -24,7 +24,7 @@
 - Total point for wining the game not updating properly before gaining points
 
 
-# 0.1.5
+# 0.1.5 (Building)
 ## Features
 
 -Building construction
@@ -41,7 +41,7 @@
 - Ship assignment issues for an existing ship group
 - HUD duplication
 
-# 0.1.4
+# 0.1.4 (Ships)
 
 ## Features
 
@@ -58,7 +58,7 @@
 - Strategic systems now glow to show themselves
 - Faction players can now be placed anywhere on the map at game start
 
-# 0.1.3
+# 0.1.3 (Fix shortcut)
 
 ## Features
 
@@ -75,7 +75,7 @@
 - Fix key binding for scores not configurable
 - Fix signal when deselecting button for key binding
 
-# 0.1.2
+# 0.1.2 (Strategic systems)
 
 ## Features
 
