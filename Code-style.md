@@ -11,13 +11,14 @@ It is also a good practice to use
 onready var node = $path
 ``` 
 There there is however a few inconveniences, let us compare some code.
-Assume that we have a secene
+Assume that we have a scene
 ```
 Root
  |--Children
     |-- GrandChildren
     
 ```
+where `GrandChildren` has a property `number` we want root to have a property `number` and update the GrandChildren's number when root's number is changed
 
 #### Code 1:
 ```GDScript
