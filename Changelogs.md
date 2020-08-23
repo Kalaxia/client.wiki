@@ -1,5 +1,9 @@
 # 0.1.6-1
 
+## Fix
+
+- Menu of composition closing all the time
+
 # 0.1.6
 
 # 0.1.5
@@ -37,6 +41,21 @@
 - Faction players can now be placed anywhere on the map at game start
 
 # 0.1.3
+
+## Features
+
+- Check if an username is already in use
+
+## Evolution
+
+- added blue tint to strategic systems
+
+## Fix
+
+- Fix ship shortcut that did not work all the time
+- Fix zoom on map
+- Fix key binding for scores not configurable
+- Fix signal when deselecting button for key binding
 
 # 0.1.2
 
