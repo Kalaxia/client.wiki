@@ -1,5 +1,7 @@
 # Wiki
 
+[home](https://github.com/Kalaxia/client/wiki)
+
 ## Architecture
 
 * [Network](Network)
