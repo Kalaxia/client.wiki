@@ -163,7 +163,7 @@
 - data remaining in memory after the game finished
 
 
-# 0.0.5
+# 0.0.5 (Shortcuts)
 
 **Long name** : 0.0.5-0-gf6021d9
 
@@ -195,7 +195,7 @@
 - Factions are return by the API instead of being hard coded inside the client
 
 
-# 0.0.3 (Combat ans ships)
+# 0.0.3 (Combat and ships)
 
 **Long name** : 0.0.3-0-ge7d5f3a
 
