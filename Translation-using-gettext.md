@@ -14,35 +14,46 @@ Moreover some text in scenes are automatically translated
 Some keys might not be found directly inside the code. You can add them inside a text file in locales (any `*.txt`) by adding `_("key")`.
 This will instruct the pybabel to add the key to the translation file.
 
-## Generate a translation file
+# Generate a translation file
+
+**Requeriement**
+- The generation pf the `.pot` use pybabel. To install this tool use `pip install babel babel-godot`
+- `gettext` tools. Windows : see [this page](https://mlocati.github.io/articles/gettext-iconv-windows.html), Linux : use your favorite package manager.
+
+The fastest and easiest method to update existing translation is to use
+```
+make update-translation
+```
+
+## Note for Windows user
+
+If you are using windows you may have a problems with `.tscn` as babel-godot has issues extracting files with windows end of line characters.
+It is advice to use the UNIX file encoding. By default godot editor use this encoding, please keep it that way. 
+Moreover, git might automatically convert en of line char to windows encoding. To deactivate this feature use `git config core.autocrlf false`.
+
+
+## Alternative methode
 
 ### First step generate a `.pot`
 
-The generation use pybabel. To install this tool use `pip install babel babel-godot`
 In order to generate a `.pot` file simply use the command 
 
 ```
 pybabel extract -F babelrc -k text -k LineEdit/placeholder_text -k tr -o locales/translation.pot .
 ```
 
-This will generate the main file that locales will use
-
-#### note for windows user
-
-If you are using windows you may have a problems with `.tscn` as babel-godot has issues extracting files with windows end of line characters.
-It is advice to use the UNIX file encoding. By default godot editor use this encoding, please keep it that way. 
-Moreover, git might automatically convert en of line char to windows encoding. To deactivate this feature use `git config core.autocrlf false`.
+This will generate the main file that locales will use.
 
 ### Second step : generate the locale file `.po`
 
-if a local file already exists use
+If a local file already exists use
 ```
 msgmerge --update --backup=none fr.po translation.pot
 ```
-inside "locales" folder.
+inside `locales` folder.
 If the file does not already exist use
 use 
 ```
 msginit --no-translator --input=translation.pot --locale=fr
 ``` 
-inside "locales" folder
+inside `locales` folder.
