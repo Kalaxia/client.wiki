@@ -2,7 +2,7 @@
 
 # 0.1.6-1 (Hot fix)
 
-0.1.6-1-0-g6e96946
+**Long name** : 0.1.6-1-0-g6e96946
 
 ## Fix
 
@@ -10,7 +10,7 @@
 
 # 0.1.6 (Game speed and size configuration)
 
-0.1.6-0-g16c3989
+**Long name** : 0.1.6-0-g16c3989
 
 ## Features
 
@@ -31,7 +31,7 @@
 
 # 0.1.5 (Building)
 
-0.1.5-0-gab11965
+**Long name** : 0.1.5-0-gab11965
 
 ## Features
 
@@ -51,7 +51,7 @@
 
 # 0.1.4 (Ships)
 
-0.1.4-0-g4e0a64f
+**Long name** : 0.1.4-0-g4e0a64f
 
 ## Features
 
@@ -70,7 +70,7 @@
 
 # 0.1.3 (Fix shortcut)
 
-0.1.3-0-ga89cb45
+**Long name** : 0.1.3-0-ga89cb45
 
 ## Features
 
@@ -89,7 +89,7 @@
 
 # 0.1.2 (Strategic systems)
 
-0.1.2-0-g1694bfd
+**Long name** : 0.1.2-0-g1694bfd
 
 ## Features
 
@@ -108,7 +108,8 @@
 - HUD redesign, selected system scaling, alerts
 
 # 0.1.1 (Map improvement)
-0.1.1-0-g52053ac
+
+**Long name** : 0.1.1-0-g52053ac
 
 ## Features
 
@@ -131,7 +132,7 @@
 
 # 0.1.0
 
-0.1.0-0-g135c67d
+**Long name** : 0.1.0-0-g135c67d
 
 ## Features
 
