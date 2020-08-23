@@ -8,6 +8,12 @@ This repository contains the front codebase of Kalaxia Game.
 
 We use Godot Engine 3.2.2 for this project.
 
+
+Game
+-----
+
+* [Changelogs](Changelogs)
+
 Architecture
 ------
 
