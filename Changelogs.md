@@ -107,7 +107,6 @@
 - Gain of victory points
 - Board of the factions victory points
 - Fixes
-
 - "Back to the main menu" button no longer crashes the server
 - Fleets are properly updated after a defensive victory
 
