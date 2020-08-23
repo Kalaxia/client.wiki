@@ -1,3 +1,5 @@
+<img src="https://www.kalaxia.com/images/logo.png" data-canonical-src="https://www.kalaxia.com/images/logo.png" width="128" height="128" />
+
 # Wiki
 
 [home](https://github.com/Kalaxia/client/wiki)
