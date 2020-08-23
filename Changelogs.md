@@ -1,3 +1,5 @@
+# 0.1.7 (TBA)
+
 # 0.1.6-1
 
 ## Fix
@@ -5,6 +7,22 @@
 - Menu of composition closing all the time
 
 # 0.1.6
+## Features
+
+- Game size and speed configuration
+
+## Evolution
+
+- Changed picto of portal
+- HUD
+  - menu evolution
+  - added hint label for key shortcut
+
+## Fix
+
+- unnecessary request to get hangar
+- Total point for wining the game not updating properly before gaining points
+
 
 # 0.1.5
 ## Features
