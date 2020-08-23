@@ -10,7 +10,13 @@ Architecture
 
 * [Network](Network)
 * [Store](Store)
-* [Code-style](Code-style)
+* [Code style](Code-style)
+
+Game element
+------------
+
+* Menu
+* Customs Buttons
 
 Good practice
 --------------
