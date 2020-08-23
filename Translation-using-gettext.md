@@ -1,15 +1,16 @@
-## Note for translators
+# Note for translators
 
 Please do not translate any entries that has not at least one dot by instance translate `action.ui_add_fleet` but do not translate `action`, the latter one is probably a text that was not implemented properly in the code.
 Also there is no need to translate keys `no_translate.*` as it is used only in the editor as placeholder text.
 Moreover incomplete keys like `action.` or `action.key.mouse_key_` can be ignored too.
 However do translate keys like `hud.details.fleet.number_of_ship_total %d` where the %d indicate that you should include a %d in the translation.
 
-## translated text inside godot
+# Translated text inside Godot
 
 For text to be translated in script use the method `tr(String)` this will use the current local to generate the text.
 To change the local use `TranslationServer.set_locale("fr")` to change the local to french.
-Moreover some text in scenes are automatically translated
+Moreover some text in scenes are automatically translated.
+Note however that `tr(String)` is not static, if you want a static methode use `TranslationServer.translate(String)`.
 
 Some keys might not be found directly inside the code. You can add them inside a text file in locales (any `*.txt`) by adding `_("key")`.
 This will instruct the pybabel to add the key to the translation file.
