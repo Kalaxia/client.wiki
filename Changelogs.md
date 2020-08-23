@@ -1,5 +1,11 @@
 # 0.1.7 (TBA)
 
+## Fix
+
+- Hangar showing queue of ships in different system
+- Ship queue visually stuck at 100% in hangar
+- Key binding reassignment not working
+
 # 0.1.6-1 (Hot fix)
 
 **Long name** : 0.1.6-1-0-g6e96946
