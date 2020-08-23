@@ -76,7 +76,7 @@
 - Strategic systems now glow to show themselves
 - Faction players can now be placed anywhere on the map at game start
 
-# 0.1.3 (Galaxy)
+# 0.1.3
 
 **Long name** : 0.1.3-0-ga89cb45
 
