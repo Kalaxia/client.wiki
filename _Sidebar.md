@@ -2,6 +2,11 @@
 
 [home](https://github.com/Kalaxia/client/wiki)
 
+Game
+-----
+
+* [Changelogs](Changelogs)
+
 ## Architecture
 
 * [Network](Network)
