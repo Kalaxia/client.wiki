@@ -1,5 +1,7 @@
 # 0.1.7 (TBA)
 
+**Long name** : TBA
+
 ## Fix
 
 - Hangar showing queue of ships in different system
