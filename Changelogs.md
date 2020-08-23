@@ -35,3 +35,23 @@
 - Loading screen at the game start to show initialization steps
 - Strategic systems now glow to show themselves
 - Faction players can now be placed anywhere on the map at game start
+
+# 0.1.3
+
+# 0.1.2
+
+## Features
+
+- Display of the goals when a new game starts
+- Fleet travel time
+- Strategic systems generations
+- Gain of victory points
+- Board of the factions victory points
+- Fixes
+
+- "Back to the main menu" button no longer crashes the server
+- Fleets are properly updated after a defensive victory
+
+## Evolutions
+
+- HUD redesign, selected system scaling, alerts
