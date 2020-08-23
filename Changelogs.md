@@ -76,13 +76,14 @@
 - Strategic systems now glow to show themselves
 - Faction players can now be placed anywhere on the map at game start
 
-# 0.1.3 (Fix shortcut)
+# 0.1.3 (Galaxy)
 
 **Long name** : 0.1.3-0-ga89cb45
 
 ## Features
 
 - Check if an username is already in use
+- New galaxy map generation
 
 ## Evolution
 
