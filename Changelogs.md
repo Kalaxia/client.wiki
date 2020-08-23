@@ -2,11 +2,16 @@
 
 # 0.1.6-1 (Hot fix)
 
+0.1.6-1-0-g6e96946
+
 ## Fix
 
 - Menu of composition closing all the time
 
 # 0.1.6 (Game speed and size configuration)
+
+0.1.6-0-g16c3989
+
 ## Features
 
 - Game size and speed configuration
@@ -25,6 +30,9 @@
 
 
 # 0.1.5 (Building)
+
+0.1.5-0-gab11965
+
 ## Features
 
 -Building construction
@@ -43,6 +51,8 @@
 
 # 0.1.4 (Ships)
 
+0.1.4-0-g4e0a64f
+
 ## Features
 
 - Ship production queue
@@ -59,6 +69,8 @@
 - Faction players can now be placed anywhere on the map at game start
 
 # 0.1.3 (Fix shortcut)
+
+0.1.3-0-ga89cb45
 
 ## Features
 
@@ -77,6 +89,8 @@
 
 # 0.1.2 (Strategic systems)
 
+0.1.2-0-g1694bfd
+
 ## Features
 
 - Display of the goals when a new game starts
@@ -94,6 +108,8 @@
 - HUD redesign, selected system scaling, alerts
 
 # 0.1.1 (Map improvement)
+0.1.1-0-g52053ac
+
 ## Features
 
 - add shortcut to center on selected system (C by default)
@@ -114,6 +130,8 @@
 - monitor display option not working
 
 # 0.1.0
+
+0.1.0-0-g135c67d
 
 ## Features
 
