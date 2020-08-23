@@ -15,8 +15,8 @@ Architecture
 Game element
 ------------
 
-* Menu
-* Customs Buttons
+* [Menu](In-game-menu)
+* [Custom buttons](Custom-buttons)
 
 Good practice
 --------------
