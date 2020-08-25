@@ -2,6 +2,10 @@
 
 **Long name** : TBA
 
+## Evolution
+- Organisation of shortcut menu
+- The main contributors of the project are now listed in the credit screen (if I did not forgot anyone)
+
 ## Fix
 
 - Hangar showing queue of ships in different system
