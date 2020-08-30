@@ -1,6 +1,6 @@
 # 0.1.7 (TBA)
 
-**Long name** : TBA
+**Long name** : 0.1.7-0-gdbda805
 
 ## Evolution
 - Organisation of shortcut menu
