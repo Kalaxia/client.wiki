@@ -1,16 +1,31 @@
-# 0.1.7 (TBA)
+# 0.1.7
 
 **Long name** : 0.1.7-0-gdbda805
+
+## Feature
+- Transfer of money
+- Transfer of fleet
+- The version of the game is shown on the loading screen
+- The credits screen display people that worked or are working on the game
 
 ## Evolution
 - Organisation of shortcut menu
 - The contributors of the project are now listed in the credit screen (if I did not forgot anyone)
+- Change position of config file : it is now at the root of the directory where the executable is
+- Add logging in `%appdata/Godot/app_userdata/Kalaxia/logs%` on Windows
+- Reorganization of the option screen
 
 ## Fix
 
 - Hangar showing queue of ships in different system
 - Ship queue visually stuck at 100% in hangar
 - Key binding reassignment not working
+- Number of ships in hangar not updating
+- Notification flickering
+
+## Technical
+- We have now automated the compilation of the Godot executable using a makefile, now more pushing the dev verion on itch.io
+
 
 # 0.1.6-1 (Hot fix)
 
