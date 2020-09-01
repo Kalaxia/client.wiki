@@ -12,7 +12,7 @@
 - Organisation of shortcut menu
 - The contributors of the project are now listed in the credit screen (if I did not forgot anyone)
 - Change position of config file : it is now at the root of the directory where the executable is
-- Add logging in `%appdata/Godot/app_userdata/Kalaxia/logs%` on Windows
+- Add logging in `%appdata%/Godot/app_userdata/Kalaxia/logs` on Windows
 - Reorganization of the option screen
 
 ## Fix
