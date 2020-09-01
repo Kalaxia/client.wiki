@@ -24,7 +24,7 @@
 - Notification flickering
 
 ## Technical
-- We have now automated the compilation of the Godot executable using a makefile, now more pushing the dev verion on itch.io
+- We have now automated the compilation of the Godot executable using a makefile, now more pushing the dev version on itch.io
 
 
 # 0.1.6-1 (Hot fix)
