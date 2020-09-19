@@ -23,7 +23,7 @@ Architecture
 
 * [Network](Network)
 * [Store](Store)
-* [Signals flow](Singals-flow)
+* [Signals flow](Signals-flow)
 * [Code style](Code-style)
 
 Game element
