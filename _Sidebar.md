@@ -16,6 +16,7 @@ Game
 
 * [Network](Network)
 * [Store](Store)
+* [Signals flow](Singals-flow)
 * [Code style](Code-style)
 
 ## Game element
