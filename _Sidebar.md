@@ -2,6 +2,11 @@
 
 [home](https://github.com/Kalaxia/client/wiki)
 
+Repository and contributing
+---------------------------
+
+* [Flow model](Flow-model)
+
 Game
 -----
 
